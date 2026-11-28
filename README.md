@@ -20,12 +20,19 @@ Analysed **8.45M in e-commerce sales revenue** across product categories, region
 3. **Fix customer experience (UX)** in high-revenue, low-rating categories
 4. **Promote other payment methods** beyond credit cards
 
-## 🧠 Skills Used
-Data Cleaning & Transformation · Exploratory Data Analysis · Data Visualization · Dashboard Building (Power BI) · Business Analytics · Trend Analysis
+## 📊 Dashboard
+**File:** [`ShopNest_Sales_Dashboard.pbix`](ShopNest_Sales_Dashboard.pbix) (open in Power BI Desktop)
 
-## 📂 Files
-- `Capstone Project.pbix`: Power BI dashboard *(to be added)*
-- `Power bi capstone project.docx`: project report *(to be added)*
+**What it covers**
+- KPIs: Total Revenue, Total Sales, order count and Delayed Orders
+- Revenue trend by order year and month
+- Revenue by product category, with a Top-N bar chart
+- Geographic split by customer state and city
+- Payment-type mix
+- Review scores against delivery delays
+
+## 🧠 Skills Used
+Data Cleaning & Transformation · Data Modeling · Exploratory Data Analysis · Data Visualization · Dashboard Building (Power BI) · Business Analytics · Trend Analysis
 
 ---
 👤 **Kishan Kumar** · [LinkedIn](https://www.linkedin.com/in/kishan-kmr/)
