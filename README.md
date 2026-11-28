@@ -21,7 +21,7 @@ Analysed **8.45M in e-commerce sales revenue** across product categories, region
 4. **Promote other payment methods** beyond credit cards
 
 ## 📊 Dashboard
-**File:** [`ShopNest_Sales_Dashboard.pbix`](ShopNest_Sales_Dashboard.pbix) (open in Power BI Desktop)
+**File:** [`Sopnest Sales Dashboard.pbix`](Sopnest%20Sales%20Dashboard.pbix) (download and open in Power BI Desktop)
 
 **What it covers**
 - KPIs: Total Revenue, Total Sales, order count and Delayed Orders
